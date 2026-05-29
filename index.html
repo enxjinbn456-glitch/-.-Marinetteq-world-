@@ -1,0 +1,600 @@
+<!DOCTYPE html>
+<html lang="mn">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>⋆. 𐙚˚࿔ Marinetteq world 𝜗𝜚˚⋆</title>
+  <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,400;0,700;0,900;1,400&family=Space+Grotesk:wght@300;400;500;600&family=Bebas+Neue&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <!-- LOADER -->
+  <div class="loader" id="loader">
+    <div class="loader-inner">
+      <div class="loader-text"> 𓆝 𓆟 𓆞 𓆝 𓆟 </div>
+      <div class="loader-bar"><div class="loader-fill"></div></div>
+    </div>
+  </div>
+
+  <!-- NAVBAR -->
+  <header class="navbar" id="navbar">
+    <div class="nav-logo-wrap">
+      <img src="heellokitty.png" class="logo3d" alt="Logo">
+    </div>
+
+    <!-- Desktop nav -->
+    <nav class="nav-center">
+      <ul class="nav-links" id="navLinks">
+        <li><a href="#home" class="nav-link active">Нүүр 𝄞⨾𓍢ִ໋</a></li>
+        <li class="dropdown">
+          <a href="https://gurlworld.com/magazine/" class="nav-link" target="_blank">Сэтгүүл ▾</a>
+          <div class="dropdown-menu">
+            <a href="https://gurlworld.com/magazine/" target="_blank">☆ G.URL Magazine</a>
+            <a href="#magazine">Бүх дугаарууд</a>
+            <a href="#">Дижитал хуулбар</a>
+            <a href="#">Хамтын багц</a>
+          </div>
+        </li>
+        <li class="dropdown">
+          <a href="#merch" class="nav-link">⊹₊˚‧︵‿₊Нэмэлт୨ᰔ୧₊‿︵‧˚₊⊹▾</a>
+          <div class="dropdown-menu">
+            <a href="https://gurlworld.com/merch/" target="_blank">🛒 Мерч</a>
+            <a href="https://gurlworld.com/art-cards/" target="_blank">🎨 Урлагийн карт</a>
+            <a href="https://gurlworld.com/product/gift-card/" target="_blank">🎁 Gift Card</a>
+            <a href="#">Постер</a>
+          </div>
+        </li>
+        <li><a href="#community" class="nav-link">Gamers ⋆. 𐙚 ˚</a></li>
+        <li><a href="#articles" class="nav-link">Нийтлэл</a></li>
+        <li><a href="https://gurlworld.com/gurl-online/" class="nav-link" target="_blank">G.URL Online ✦</a></li>
+        <li><a href="#about" class="nav-link">Бидний тухай</a></li>
+      </ul>
+    </nav>
+
+    <div class="nav-right">
+      <button class="nav-search-btn" aria-label="Хайх">
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><circle cx="11" cy="11" r="8"/><line x1="21" y1="21" x2="16.65" y2="16.65"/></svg>
+      </button>
+      <a href="https://gurlworld.com/merch/" target="_blank" class="nav-cart" aria-label="Сагс">
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M6 2L3 6v14a2 2 0 002 2h14a2 2 0 002-2V6l-3-4z"/><line x1="3" y1="6" x2="21" y2="6"/><path d="M16 10a4 4 0 01-8 0"/></svg>
+        <span class="cart-badge">0</span>
+      </a>
+      <button class="hamburger" id="hamburger" aria-label="Цэс нээх">
+        <span></span><span></span><span></span>
+      </button>
+    </div>
+  </header>
+
+  <!-- MOBILE OVERLAY -->
+  <div class="mobile-overlay" id="mobileOverlay"></div>
+
+  <!-- MOBILE MENU -->
+  <div class="mobile-menu" id="mobileMenu">
+    <div class="mobile-menu-header">
+      <button class="mobile-close" id="mobileClose">✕</button>
+    </div>
+    <ul class="mobile-nav">
+      <li><a href="#home" class="mobile-nav-link pink-highlight">Home</a></li>
+      <li>
+        <button class="mobile-nav-link" id="mobMagToggle">Magazine ▾</button>
+        <ul class="mobile-sub" id="mobMagSub" style="display:none">
+          <li><a href="https://gurlworld.com/magazine/" target="_blank">☆ G.URL Magazine</a></li>
+          <li><a href="#magazine">Бүх дугаарууд</a></li>
+          <li><a href="#">Дижитал хуулбар</a></li>
+          <li><a href="#">Хамтын багц</a></li>
+        </ul>
+      </li>
+      <li>
+        <button class="mobile-nav-link pink-highlight" id="mobExtrasToggle">Extras ▴</button>
+        <ul class="mobile-sub" id="mobExtrasSub">
+          <li><a href="https://gurlworld.com/merch/" target="_blank">🛒 Мерч</a></li>
+          <li><a href="https://gurlworld.com/art-cards/" target="_blank">🎨 Урлагийн карт</a></li>
+          <li><a href="https://gurlworld.com/product/gift-card/" target="_blank">🎁 Gift Card</a></li>
+          <li><a href="#">Постер</a></li>
+          <li><a href="https://gurlworld.com/gurl-online/" target="_blank">G.URL Online ✦</a></li>
+          <li><a href="#">My Account</a></li>
+        </ul>
+      </li>
+      <li><a href="#community" class="mobile-nav-link">Gamers</a></li>
+      <li><a href="#articles" class="mobile-nav-link">Нийтлэл</a></li>
+      <li><a href="#about" class="mobile-nav-link">Бидний тухай</a></li>
+    </ul>
+    <div class="mobile-menu-footer">✦ Gamers world ✦</div>
+  </div>
+
+  <!-- HERO -->
+  <section class="hero" id="home">
+    <div class="hero-bg">
+      <div class="hero-orb orb1"></div>
+      <div class="hero-orb orb2"></div>
+      <div class="hero-orb orb3"></div>
+    </div>
+      <div class="hero-cta">
+        <a href="#magazine" class="btn btn-primary">Сэтгүүл үзэх</a>
+        <a href="#articles" class="btn btn-ghost">Нийтлэл унших</a>
+      </div>
+    </div>
+    <div class="hero-scroll"><div class="scroll-line"></div></div>
+  </section>
+
+  <!-- TICKER -->
+  <div class="ticker-wrap">
+    <div class="ticker-track">
+      <span>✦ PRE-ORDER NOW! ✦ ‧ ✦ ‧ ₊ ˚ ✧ ₊ ˚ ʚ₍ .ˬ. ₎ɞ ˚ ✦ ‧ VALORANT ✦ LEAGUE OF LEGENDS ʕ•ᴥ•ʔ GENSHIN IMPACT ✦ СТРИМЕР ✦ ‧ ✦ ‧ ₊ ˚ ✧ ₊ ˚ ʚ₍ .ˬ. ₎ɞ ˚ ✦ ‧COSPLAY ✦ ESPORTS ʕ•ᴥ•ʔ МОНГОЛ ГЕЙМЕР ✦ ОНЛАЙН СОЁЛ ʕ•ᴥ•ʔ ДИЖИТАЛ УРЛАГ ✦ PRE-ORDER NOW! ✦ ‧ ✦ ‧ ₊ ˚ ✧ ₊ ˚ ʚ₍ .ˬ. ₎ɞ ˚ ✦ ‧ MINECRAFT ʕ•ᴥ•ʔ VALORANT ✦</span>
+      <span>✦ PRE-ORDER NOW! ✦ ‧ ✦ ‧ ₊ ˚ ✧ ₊ ˚ ʚ₍ .ˬ. ₎ɞ ˚ ✦ ‧ VALORANT ✦ LEAGUE OF LEGENDS ʕ•ᴥ•ʔ GENSHIN IMPACT ✦ СТРИМЕР ✦ ‧ ✦ ‧ ₊ ˚ ✧ ₊ ˚ ʚ₍ .ˬ. ₎ɞ ˚ ✦ ‧ COSPLAY ✦ ESPORTS ʕ•ᴥ•ʔ МОНГОЛ ГЕЙМЕР ✦ ОНЛАЙН СОЁЛ ʕ•ᴥ•ʔ ДИЖИТАЛ УРЛАГ ✦ PRE-ORDER NOW! ✦ ‧ ✦ ‧ ₊ ˚ ✧ ₊ ˚ ʚ₍ .ˬ. ₎ɞ ˚ ✦ ‧  MINECRAFT ʕ•ᴥ•ʔ VALORANT ✦</span>
+    </div>
+  </div>
+  <div class="ticker-wrap2">
+    <div class="ticker-track2">
+      <span>°ʚ♡ɞ° EVERY MONDAY °ʚ♡ɞ° BLOG °ʚ♡ɞ° ШИНЭ НИЙТЛЭЛ °ʚ♡ɞ° EVERY MONDAY °ʚ♡ɞ° BLOG °ʚ♡ɞ° ШИНЭ НИЙТЛЭЛ °ʚ♡ɞ°</span>
+      <span>°ʚ♡ɞ° EVERY MONDAY °ʚ♡ɞ° BLOG °ʚ♡ɞ° ШИНЭ НИЙТЛЭЛ °ʚ♡ɞ° EVERY MONDAY °ʚ♡ɞ° BLOG °ʚ♡ɞ° ШИНЭ НИЙТЛЭЛ °ʚ♡ɞ°</span>
+    </div>
+  </div>
+
+  <!-- MAGAZINE SECTION -->
+  <section class="magazine-section" id="magazine">
+    <div class="section-header">
+      <div class="section-eyebrow">— Сэтгүүл —</div>
+      <h2 class="section-title">Сүүлийн <em>дугаарууд</em></h2>
+    </div>
+    <div class="magazine-grid">
+      <div class="mag-card" data-article="0">
+        <div class="mag-card-img"><img src="addison.jpg" alt="Addison Rae" class="mag-image"></div>
+        <div class="mag-card-info">
+          <span class="mag-tag">NEW EPISODES</span>
+          <h3>Аддисон Рэй бүжиглэж, хашгирч, попын дараагийн шүтээн болох байр сууриа эзэлсэн үү?</h3>
+          <p>September 11, 2025</p>
+          <a class="mag-link">унших →</a>
+        </div>
+      </div>
+      <div class="mag-card featured" data-article="1">
+        <div class="mag-card-img"><img src="Hellokitty.jpg" alt="Hello Kitty" class="mag-image"></div>
+        <div class="mag-card-info">
+          <span class="mag-tag">NEW EPISODES</span>
+          <h3>Hello Kitty-ийн анхны томоохон DLC гарч ирэв - мөн энэ нь гурилаар хийгдсэн</h3>
+          <p>July 31, 2025</p>
+          <a class="mag-link">унших →</a>
+        </div>
+      </div>
+      <div class="mag-card" data-article="2">
+        <div class="mag-card-img"><img src="1.jpg" class="mag-image"></div>
+        <div class="mag-card-info">
+          <span class="mag-tag">NEW EPISODES</span>
+          <h3>PS1 дүрслэлээр дамжуулан Birmingham өөрчилж буй уран бүтээлчтэй танилцаарай</h3>
+          <p>February 13, 2026</p>
+          <a class="mag-link">унших →</a>
+        </div>
+      </div>
+    </div>
+
+    <!-- G.URL Magazine Banner -->
+    <div style="text-align:center; margin-top:2.5rem;">
+      <a href="https://gurlworld.com/magazine/" target="_blank" class="btn btn-primary" style="font-size:.9rem; padding:15px 36px;">
+        ☆ G.URL Magazine үзэх →
+      </a>
+    </div>
+  </section>
+
+  <!-- MERCH SECTION -->
+  <section class="merch-section" id="merch">
+    <div class="section-header">
+      <div class="section-eyebrow">— Мерч —</div>
+      <h2 class="section-title"><em>Дэлгүүр</em></h2>
+    </div>
+
+    <div class="merch-showcase">
+      <!-- Big featured image -->
+      <div class="merch-main-img-wrap" id="merchImgWrap">
+        <img src="KEY1.jpg" alt="Sticka x G.URL Keychain" class="merch-main-img" id="merchMainImg">
+        <span class="merch-main-badge" id="merchBadge">LIMITED</span>
+        <span class="merch-img-counter" id="merchCounter">1 / 4</span>
+      </div>
+
+      <!-- Info panel -->
+      <div class="merch-info-panel">
+        <span class="merch-tag" id="merchTag">STICKA STUDIOS × G.URL</span>
+        <h2 id="merchTitle">Keychain — <em>Pastel Lilac</em></h2>
+        <div class="merch-price-row">
+          <span class="merch-price-big" id="merchPrice">£14.00</span>
+          <span class="merch-price-old">£18.00</span>
+        </div>
+        <p class="merch-desc" id="merchDesc">
+          Stainless steel keychain with Harajuku-inspired charms from Sticka Studios. Features pastel chain links, a bear lollipop charm, flower bead, and laser-cut G.URL logo tag. Lightweight, durable, and easy to clip onto keys or bags. One of one!
+        </p>
+        <span class="merch-collab">🤝 Sticka Studios × G.URL хамтын бүтээл</span>
+
+        <!-- Auto-rotate progress -->
+        <div class="merch-progress">
+          <div class="merch-dot active" data-idx="0"></div>
+          <div class="merch-dot" data-idx="1"></div>
+          <div class="merch-dot" data-idx="2"></div>
+          <div class="merch-dot" data-idx="3"></div>
+          <div class="merch-auto-bar">
+            <div class="merch-auto-fill" id="merchAutoFill"></div>
+          </div>
+        </div>
+
+        <!-- Thumbnails -->
+        <div class="merch-thumbs">
+          <div class="merch-thumb active" data-idx="0"><img src="KEY1.jpg" alt="Variant 1"></div>
+          <div class="merch-thumb" data-idx="1"><img src="KEY2.jpg" alt="Variant 2"></div>
+          <div class="merch-thumb" data-idx="2"><img src="KEY3.jpg" alt="Variant 3" style="filter:hue-rotate(30deg)"></div>
+          <div class="merch-thumb" data-idx="3"><img src="KEY4.jpg" alt="Variant 4" style="filter:hue-rotate(180deg) saturate(1.5)"></div>
+        </div>
+
+        <div class="merch-cta-row">
+          <button class="merch-add-btn" onclick="alert('Удахгүй нэмэгдэнэ! ✨')">🛒 Сагсанд нэмэх</button>
+          <a href="https://gurlworld.com/merch/" target="_blank" class="btn btn-outline" style="border-radius:999px;padding:14px 20px;">Дэлгэрэнгүй →</a>
+        </div>
+      </div>
+    </div>
+
+    <!-- Quick links to shop pages -->
+    <div style="max-width:1100px; margin:2rem auto 0; display:flex; gap:1rem; flex-wrap:wrap; justify-content:center;">
+      <a href="https://gurlworld.com/merch/" target="_blank" class="btn btn-outline">🛒 Бүх мерч</a>
+      <a href="https://gurlworld.com/art-cards/" target="_blank" class="btn btn-outline">🎨 Урлагийн карт</a>
+      <a href="https://gurlworld.com/product/gift-card/" target="_blank" class="btn btn-outline">🎁 Gift Card</a>
+    </div>
+  </section>
+
+  <!-- ABOUT STRIP -->
+  <section class="about-strip" id="about">
+    <div class="about-content">
+      <div class="about-text">
+        <div class="section-eyebrow">— Бидний тухай —</div>
+        <h2>Онлайн охидод <em>зориулсан орон зай</em></h2>
+        <p><strong>⋆. 𐙚˚࿔ Marinetteq world 𝜗𝜚˚⋆</strong> нь Gamers болон онлайн коммунитид зориулсан сэтгүүл юм. Жилд хоёр удаа бид шинэ дугаар гаргаж, онлайн ертөнцийн өнгө, аясыг хадгалан авч тодорхойлно.</p>
+        <a href="https://gurlworld.com/gurl-online/" target="_blank" class="btn btn-primary">G.URL Online ✦</a>
+      </div>
+      <div class="about-visual">
+        <div class="about-badge">
+          <span class="badge-big">✦</span>
+          <span>girls</span>
+          <span class="badge-big">Gamer</span>
+          <span class="badge-big">✦</span>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ARTICLES SECTION -->
+  <section class="articles-section" id="articles">
+    <div class="section-header">
+      <div class="section-eyebrow">— Нийтлэл —</div>
+      <h2 class="section-title">Сүүлийн <em>мэдээ</em></h2>
+    </div>
+
+    <div class="articles-grid">
+      <article class="article-card big" data-article="3">
+        <div class="article-img"><img src="fancy.jpg" alt="cpp"></div>
+        <div class="article-info">
+          <span class="article-cat"> Whats new ?</span>
+          <h3>Фанти: Ягаан Пантереесс Чимээгүйхэн ноёрхож байна</h3>
+          <p class="article-date">2026 оны 2-р сарын 13</p>
+          <p>PinkPantheress дуу нь зүрх шимшрэм сонсогдож, бараг л таныг оруулдаггүй ч гэсэн таны хэзээ ч унших ёсгүй байсан мессеж шиг үргэлжилсээр байдаг.</p>
+          <button class="article-link">Унших →</button>
+        </div>
+      </article>
+
+      <article class="article-card" data-article="4">
+        <div class="article-img"><img src="ria.jpg" alt="Streamer"></div>
+        <div class="article-info">
+          <span class="article-cat">FASHION</span>
+          <h3>Рианнагийн гоо сайхны эзэнт гүрэн Runeterra-д нэвтэрлээ</h3>
+          <p class="article-date">2026 оны 2-р сарын 11</p>
+          <button class="article-link">Унших →</button>
+        </div>
+      </article>
+
+      <article class="article-card" data-article="5">
+        <div class="article-img"><img src="diva.jpg" alt="Digital Art"></div>
+        <div class="article-info">
+          <span class="article-cat">УРЛАГ</span>
+          <h3>Дива илэрлээ: Дива Флоренс чамайг одоо харах болно.</h3>
+          <p class="article-date">2025 оны 12-р сарын 3</p>
+          <button class="article-link">Унших →</button>
+        </div>
+      </article>
+
+      <article class="article-card" data-article="6">
+        <div class="article-img"><img src="esport.jpg" alt="Esports"></div>
+        <div class="article-info">
+          <span class="article-cat">ESPORTS</span>
+          <h3>Монголын эмэгтэйчүүдийн WAOW GG Esports баг MLBB ДАШТ-д анх удаа оролцоно</h3>
+          <p class="article-date">2025 оны 10-р сарын 19</p>
+          <button class="article-link">Унших →</button>
+        </div>
+      </article>
+
+      <article class="article-card" data-article="7">
+        <div class="article-img"><img src="barbiiie.jpg" alt="Nostalgic"></div>
+        <div class="article-info">
+          <span class="article-cat">Nostalgic</span>
+          <h3>Style Savvy: Nintendo DS-д зориулсан дурсамжтай хувцаслалтын тоглоом</h3>
+          <p class="article-date">2025 оны 9-р сарын 11</p>
+          <button class="article-link">Унших →</button>
+        </div>
+      </article>
+    </div>
+  </section>
+
+  <!-- COMMUNITY SECTION -->
+  <section class="community-section" id="community">
+    <div class="community-inner">
+      <div class="section-eyebrow light">— Коммунити —</div>
+      <h2> Gamer <em> охидын </em> клуб</h2>
+      <p>Монголын 500+ эмэгтэй геймертэй нэгдэж, өөрийн ертөнцийг хуваалц</p>
+      <div class="community-tags">
+        <span class="ctag">🎮 GAMER</span>
+        <span class="ctag">🌸 COSPLAY</span>
+        <span class="ctag">✨ STREAMER</span>
+        <span class="ctag">🎨 Digital ART</span>
+        <span class="ctag">💜 RPGS</span>
+        <span class="ctag">⚡ Esports</span>
+      </div>
+      <a href="https://gurlworld.com/gurl-online/" target="_blank" class="btn btn-white">G.URL Online-д нэгдэх ✦</a>
+    </div>
+  </section>
+
+  <!-- NEWSLETTER -->
+  <section class="newsletter-section">
+    <div class="newsletter-inner">
+      <div class="section-eyebrow">— Мэдээлэл авах —</div>
+      <h2>⋆. 𐙚˚࿔ Marinetteq world 𝜗𝜚˚⋆<br/><em>мэдээлэл авах</em></h2>
+      <p>Шинэ дугаар, нийтлэл, арга хэмжээний мэдээг хамгийн түрүүнд авна</p>
+      <div class="newsletter-form">
+        <input type="email" placeholder="Имэйл хаягаа оруул..." class="newsletter-input" />
+        <button type="button" class="btn btn-primary">Бүртгүүлэх</button>
+      </div>
+    </div>
+  </section>
+
+  <!-- FOOTER -->
+  <footer class="footer">
+    <div class="footer-top">
+      <div class="footer-brand">
+        <div class="footer-logo">⋆. 𐙚˚࿔ Marinetteq world 𝜗𝜚˚⋆</div>
+        <p>Монгол эмэгтэй геймерүүдийн сэтгүүл.<br/>2024 оноос хойш.</p>
+        <div class="footer-socials">
+          <a href="#" class="social-link">TW</a>
+          <a href="#" class="social-link">IG</a>
+          <a href="#" class="social-link">DC</a>
+          <a href="#" class="social-link">YT</a>
+        </div>
+      </div>
+      <div class="footer-links">
+        <div class="footer-col">
+          <h4>Сэтгүүл</h4>
+          <a href="https://gurlworld.com/magazine/" target="_blank">☆ G.URL Magazine</a>
+          <a href="#">Бүх дугаарууд</a>
+          <a href="#">Дижитал хуулбар</a>
+          <a href="#">Захиалга</a>
+        </div>
+        <div class="footer-col">
+          <h4>Дэлгүүр</h4>
+          <a href="https://gurlworld.com/merch/" target="_blank">🛒 Мерч</a>
+          <a href="https://gurlworld.com/art-cards/" target="_blank">🎨 Урлагийн карт</a>
+          <a href="https://gurlworld.com/product/gift-card/" target="_blank">🎁 Gift Card</a>
+        </div>
+        <div class="footer-col">
+          <h4>Коммунити</h4>
+          <a href="https://gurlworld.com/gurl-online/" target="_blank">G.URL Online ✦</a>
+          <a href="#">Нийтлэл</a>
+          <a href="#">Арга хэмжээ</a>
+        </div>
+        <div class="footer-col">
+          <h4>Холбоо</h4>
+          <a href="#">Бидний тухай</a>
+          <a href="#">Холбоо барих</a>
+          <a href="#">Нууцлал</a>
+        </div>
+      </div>
+    </div>
+  </footer>
+
+  <!-- FOOTER PLAYER -->
+  <div class="footer-player-section">
+    <div class="spotify-embed">
+      <iframe
+        src="https://open.spotify.com/embed/playlist/6sZy0qW4agTGBE5RH8xvQC?utm_source=generator"
+        width="100%"
+        height="352"
+        frameBorder="0"
+        allowfullscreen=""
+        allow="autoplay; clipboard-write; encrypted-media; fullscreen; picture-in-picture"
+        loading="lazy">
+      </iframe>
+    </div>
+
+    <div class="footer-player-inner">
+      <div class="music-player" id="musicPlayer"></div>
+      <div class="footer-player-links">
+        <div class="footer-col">
+          <h4>FAQ</h4>
+          <a href="#">Нийтлэг асуулт</a>
+          <a href="#">Захиалгын тусламж</a>
+          <a href="#">Холбоо барих</a>
+        </div>
+        <div class="footer-col">
+          <h4>Submissions</h4>
+          <a href="#">Нийтлэл илгээх</a>
+          <a href="#">Зурган материал</a>
+          <a href="#">Урлаг оролцуулах</a>
+        </div>
+        <div class="footer-col">
+          <h4>Нууцлал</h4>
+          <a href="#">Cookie Policy</a>
+          <a href="#">Privacy Policy</a>
+          <a href="#">Terms & Conditions</a>
+        </div>
+        <div class="footer-col">
+          <h4>⋆. 𐙚˚ Links ˚⋆</h4>
+          <a href="https://gurlworld.com/magazine/" target="_blank">☆ G.URL Magazine</a>
+          <a href="https://gurlworld.com/merch/" target="_blank">🛒 Мерч</a>
+          <a href="https://gurlworld.com/art-cards/" target="_blank">🎨 Урлагийн карт</a>
+          <a href="https://gurlworld.com/product/gift-card/" target="_blank">🎁 Gift Card</a>
+          <a href="https://gurlworld.com/gurl-online/" target="_blank">G.URL Online ✦</a>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <div class="footer-bottom-bar">
+    <div class="footer-bottom">
+      <span>© 2024–2026 ⋆. 𐙚˚࿔ Marinetteq world 𝜗𝜚˚⋆. Бүх эрх хуулиар хамгаалагдсан.</span>
+      <span>Layout and design by ⋆. 𐙚˚࿔ Marinetteq 𝜗𝜚˚⋆.</span>
+      <span>✦ Монгол геймерийн ертөнц ✦</span>
+    </div>
+  </div>
+
+  <!-- ARTICLE MODAL -->
+  <div class="modal-overlay" id="modalOverlay">
+    <div class="modal-box" id="modalBox">
+      <button class="modal-close" id="modalClose">✕</button>
+      <div id="modalContent"></div>
+    </div>
+  </div>
+
+  <script>
+    const articles = [
+      { cat:'СЭТГҮҮЛ', img:'addison.jpg', title:'Аддисон Рэй бүжиглэж, хашгирч, попын дараагийн шүтээн болох байр сууриа эзэлсэн үү?', date:'September 11, 2025',
+        body:`<p>Аддисон Рэй — TikTok-оос гарч ирсэн, одоо бол нэгдүгээр зэрэглэлийн поп артист болоод байгаа залуу одод. Тэрээр зөвхөн бүжиг, гоо үзэмжээрээ биш, харин хөгжимд дуугаа нийлүүлж, дэлхийн тайзнаа гарцаагүй орж ирлээ.</p><p>"2 Die 4" дуугаараа ялалт байгуулсны дараа тэр зогсоогүй. Шинэ EP нь 100+ сая стрим цуглуулж, Forbes залуу тэргүүлэгчдийн жагсаалтад орлоо.</p><p>Монгол фэнүүд ч гэсэн TikTok-оор дамжуулан Аддисоны дуунуудыг дэлгэрүүлж, тусгай cover challenge зохион байгуулсан байна.</p>` },
+      { cat:'СЭТГҮҮЛ', img:'Hellokitty.jpg', title:'Hello Kitty-ийн анхны томоохон DLC гарч ирэв — мөн энэ нь гурилаар хийгдсэн', date:'July 31, 2025',
+        body:`<p>Hello Kitty-ийн шинэ DLC гарч ирсэн нь гэнэтийн мэдээ байлаа. Гэвч хамгийн гайхалтай зүйл нь — энэхүү DLC нь гурилан барааны дизайн, өнгө загварыг ашигласан байдаг.</p><p>Sanrio компани болон indie тоглоомын студитой хамтарсан энэ бүтээл нь "kawaii food culture"-ийг тоглоомын ертөнцтэй амжилттай нэгтгэсэн.</p><p>Тоглогчид шинэ character skin, mini-game, хоолны газрын декор зэрэг 50 гаруй шинэ item авах боломжтой.</p>` },
+      { cat:'СЭТГҮҮЛ', img:'1.jpg', title:'PS1 дүрслэлээр дамжуулан Birmingham өөрчилж буй уран бүтээлчтэй танилцаарай', date:'February 13, 2026',
+        body:`<p>Jake Morrison — Birmingham хотын уран бүтээлч. Тэрбээр PS1-ийн low-poly aesthetic-ийг ашиглан өөрийн хотын газрын зургийг шинэчлэн дүрсэлж байна.</p><p>Хуучин үеийн тоглоомын дүрслэл нь зөвхөн ностальгийн хэрэгсэл биш, харин орчин үеийн дижитал урлагийн чиг хандлага болж хувирсан байна.</p>` },
+      { cat:' Whats new ?', img:'fancy.jpg', title:'Фанти: Ягаан Пантереесс Чимээгүйхэн ноёрхож байна', date:'2026 оны 2-р сарын 13',
+        body:`<p>PinkPantheress дуу нь зүрх шимшрэм сонсогдож, бараг л таныг оруулдаггүй ч гэсэн таны хэзээ ч унших ёсгүй байсан мессеж шиг үргэлжилсээр байдаг.</p><p>Энэ нь сэтгэл хөдөлгөм байсан: түүний хоолой таны сургуулийн диско, MSN-ээс хагас санаж байгаа зүйлсийн дээгүүр хөвж, утсан дээр чинь гацсан 2005 оны сүнс шиг байв.</p>` },
+      { cat:'FASHION', img:'ria.jpg', title:'Рианнагийн гоо сайхны эзэнт гүрэн Runeterra-д нэвтэрлээ', date:'2026 оны 2-р сарын 11',
+        body:`<p>League of Legends нь Рианнагийн Fenty Beauty-тэй хамтран Arcane цувралыг гаргахад хоёр брэндийн шүтэн бишрэгчид тоглоом болон өндөр загварын гоо сайхныг өмнө нь хэзээ ч хийж байгаагүй байдлаар нэгтгэсэн хамтын ажиллагаагаар шагнагдсан.</p><p>Undarmaa — 2 жил Twitch дээр стрим хийж байгаа Монгол охин. Одоо 12,000 гаруй follower-тэй болоод, брэндүүдтэй хамтран ажиллаж байна.</p>` },
+      { cat:'УРЛАГ', img:'diva.jpg', title:'Дива илэрлээ: Дива Флоренс чамайг одоо харах болно.', date:'2025 оны 12-р сарын 3',
+        body:`<p>Монголын залуу уран бүтээлчид дижитал урлагийг ашиглан уламжлалт мотивийг орчин үетэй холбож байна.</p><p>Дива Флоренс эмх замбараагүй байдал ноёрхсон, загварын дүрэм журам байхгүй, өөртөө итгэх итгэл бүх зүйл болсон ертөнцийг бүтээжээ.</p>` },
+      { cat:'ESPORTS', img:'esport.jpg', title:'Монголын эмэгтэйчүүдийн WAOW GG Esports баг MLBB ДАШТ-д анх удаа оролцоно', date:'2025 оны 10-р сарын 19',
+        body:`<p>Монгол Улсын цахим спортын эмэгтэй тамирчид анх удаа олон улсын томоохон тэмцээнд оролцохоор болсон нь түүхэн үйл явдал боллоо.</p><p>"Pink Wolves" — Монголын анхны бүрэн эмэгтэй esports баг 2025 онд байгуулагдлаа. Тэд Valorant, League of Legends тэмцээнүүдэд оролцож байна.</p>` },
+      { cat:'Nostalgic', img:'barbiiie.jpg', title:'Style Savvy: Nintendo DS-д зориулсан дурсамжтай хувцаслалтын тоглоом', date:'2025 оны 9-р сарын 11',
+        body:`<p>Эдгээрийн олонх нь аватаруудыг хувцаслах хувцас өгдөг сонгодог, товшиж сонгож болдог тоглоомууд байв.</p><p>Style Savvy нь загварын тоглоом юм — 2020 онд Nintendo Switch-д зай гаргахын тулд зогссоны дараа онлайнаар зарим талаараа алга болсон. Гэхдээ фэнүүд одоо ч дурсаж байна!</p>` }
+    ];
+
+    // ── MODAL ──
+    const overlay = document.getElementById('modalOverlay');
+    const modalContent = document.getElementById('modalContent');
+    document.getElementById('modalClose').addEventListener('click', closeModal);
+    overlay.addEventListener('click', e => { if(e.target===overlay) closeModal(); });
+    document.addEventListener('keydown', e => { if(e.key==='Escape') closeModal(); });
+    function openArticle(idx) {
+      const a = articles[idx];
+      let imgHtml = a.img
+        ? `<img src="${a.img}" class="modal-hero" onerror="this.style.display='none'">`
+        : `<div class="modal-hero-placeholder" style="background:linear-gradient(135deg,#ffe0f0,#e8d5ff)">${a.imgEmoji||'✨'}</div>`;
+      modalContent.innerHTML = `${imgHtml}<div class="modal-body"><span class="modal-cat">${a.cat}</span><h2 class="modal-title">${a.title}</h2><div class="modal-date">${a.date}</div><div class="modal-content">${a.body}</div></div>`;
+      overlay.classList.add('open');
+      document.body.style.overflow='hidden';
+    }
+    function closeModal() { overlay.classList.remove('open'); document.body.style.overflow=''; }
+    document.querySelectorAll('[data-article]').forEach(el => el.addEventListener('click', () => openArticle(+el.dataset.article)));
+    document.querySelectorAll('.article-link').forEach(btn => btn.addEventListener('click', e => { e.stopPropagation(); const c=btn.closest('[data-article]'); if(c) openArticle(+c.dataset.article); }));
+    document.querySelectorAll('.mag-link').forEach(a => a.addEventListener('click', e => { e.preventDefault(); const c=a.closest('[data-article]'); if(c) openArticle(+c.dataset.article); }));
+
+    // ── LOADER ──
+    window.addEventListener('load', () => { setTimeout(() => document.getElementById('loader').classList.add('done'), 1400); });
+
+    // ── NAVBAR SCROLL + ACTIVE ──
+    const navLinks = document.querySelectorAll('.nav-link');
+    window.addEventListener('scroll', () => {
+      document.getElementById('navbar').classList.toggle('scrolled', window.scrollY > 60);
+    });
+    navLinks.forEach(link => {
+      link.addEventListener('click', function() {
+        if(!this.href || this.href.includes('#')) {
+          navLinks.forEach(l => l.classList.remove('active'));
+          this.classList.add('active');
+        }
+      });
+    });
+
+    // ── HAMBURGER / MOBILE MENU ──
+    const mobileMenu = document.getElementById('mobileMenu');
+    const mobileOverlay = document.getElementById('mobileOverlay');
+    function openMenu() { mobileMenu.classList.add('open'); mobileOverlay.classList.add('open'); document.body.style.overflow='hidden'; }
+    function closeMenu() { mobileMenu.classList.remove('open'); mobileOverlay.classList.remove('open'); document.body.style.overflow=''; }
+    document.getElementById('hamburger').addEventListener('click', openMenu);
+    document.getElementById('mobileClose').addEventListener('click', closeMenu);
+    mobileOverlay.addEventListener('click', closeMenu);
+    document.querySelectorAll('.mobile-nav-link:not(button)').forEach(a => a.addEventListener('click', closeMenu));
+
+    document.getElementById('mobMagToggle').addEventListener('click', function() {
+      const sub = document.getElementById('mobMagSub');
+      const open = sub.style.display !== 'none';
+      sub.style.display = open ? 'none' : 'block';
+      this.textContent = 'Magazine ' + (open ? '▾' : '▴');
+    });
+    document.getElementById('mobExtrasToggle').addEventListener('click', function() {
+      const sub = document.getElementById('mobExtrasSub');
+      const open = sub.style.display !== 'none';
+      sub.style.display = open ? 'none' : 'block';
+      this.textContent = 'Extras ' + (open ? '▾' : '▴');
+    });
+
+    // ── SCROLL REVEAL ──
+    const observer = new IntersectionObserver(entries => {
+      entries.forEach(e => { if(e.isIntersecting){ e.target.classList.add('visible'); observer.unobserve(e.target); } });
+    }, { threshold: 0.1 });
+    document.querySelectorAll('.mag-card,.article-card,.about-text,.about-visual').forEach(el => observer.observe(el));
+
+    // ── STAR CURSOR ──
+    document.addEventListener('mousemove', e => {
+      const s = document.createElement('span');
+      s.innerHTML = '★';
+      s.style.cssText = `position:fixed;left:${e.clientX}px;top:${e.clientY}px;color:hotpink;pointer-events:none;font-size:35px;z-index:9999;animation:starFade .7s linear forwards;`;
+      document.body.appendChild(s);
+      setTimeout(() => s.remove(), 700);
+    });
+
+    // ── MERCH CAROUSEL ──
+    const merchItems = [
+      { img:'KEY1.jpg', badge:'LIMITED', tag:'STICKA STUDIOS × G.URL', title:'Keychain — <em>Pastel Lilac</em>', price:'£14.00', desc:'Харажукугаас санаа авсан сахиустай зэвэрдэггүй ган түлхүүрийн оосор. Пастел гинжний холбоос, болор баавгайн чихэр хэлбэртэй сахиус, цэцгийн бөмбөлгүүд болон лазераар сийлсэн G.URL логоны шошготой. Нэг л!' },
+      { img:'KEY2.jpg', badge:'NEW', tag:'STICKA STUDIOS × G.URL', title:'Keychain — <em>Cherry Pink</em>', price:'£14.00', desc:'Гялалзсан нум, шар цэцгийн сувс, G.URL зэвэрдэггүй ган логотой ягаан интоорын хэлбэртэй түлхүүрийн оосор. Хөнгөн бас өхөөрдөм!' },
+      { img:'KEY3.jpg', filterStyle:'hue-rotate(30deg)', badge:'BESTSELLER', tag:'STICKA STUDIOS × G.URL', title:'Keychain — <em>Candy Stripe</em>', price:'£14.00', desc:'Зүрхэн хэлбэртэй зүүлт, пастел нум, G.URL зэвэрдэггүй ган логотой чихэр судалтай бөгжтэй түлхүүрийн оосор. Авсаархан бас гоё!' },
+      { img:'KEY4.jpg', filterStyle:'hue-rotate(180deg) saturate(1.5)', badge:'LIMITED', tag:'STICKA STUDIOS × G.URL', title:'Keychain — <em>Angel Bear</em>', price:'£14.00', desc:'Солонгорсон сахиусан тэнгэрийн далавчны чимэглэлтэй жигнэмэг баавгайн бөмбөлгүүд, ягаан бөмбөлгүүд болон G.URL зэвэрдэггүй ган шошготой. Мөрөөдөл мэт бөгөөд цор ганц!' }
+    ];
+
+    let curMerch = 0, merchTimer = null;
+    const DURATION = 3000;
+    const mainImg = document.getElementById('merchMainImg');
+    const badge = document.getElementById('merchBadge');
+    const counter = document.getElementById('merchCounter');
+    const mTitle = document.getElementById('merchTitle');
+    const mPrice = document.getElementById('merchPrice');
+    const mDesc = document.getElementById('merchDesc');
+    const mTag = document.getElementById('merchTag');
+    const autoFill = document.getElementById('merchAutoFill');
+    const dots = document.querySelectorAll('.merch-dot');
+    const thumbs = document.querySelectorAll('.merch-thumb');
+
+    function setMerch(idx) {
+      curMerch = (idx + merchItems.length) % merchItems.length;
+      const item = merchItems[curMerch];
+      mainImg.classList.add('fade-out');
+      setTimeout(() => { mainImg.src = item.img; mainImg.style.filter = item.filterStyle||''; mainImg.classList.remove('fade-out'); }, 350);
+      badge.textContent = item.badge;
+      counter.textContent = `${curMerch+1} / ${merchItems.length}`;
+      mTitle.innerHTML = item.title;
+      mPrice.textContent = item.price;
+      mDesc.textContent = item.desc;
+      mTag.textContent = item.tag;
+      dots.forEach((d,i) => d.classList.toggle('active', i===curMerch));
+      thumbs.forEach((t,i) => t.classList.toggle('active', i===curMerch));
+      if(merchTimer) clearTimeout(merchTimer);
+      autoFill.style.transition = 'none';
+      autoFill.style.width = '0%';
+      requestAnimationFrame(() => { autoFill.style.transition = `width ${DURATION}ms linear`; autoFill.style.width = '100%'; });
+      merchTimer = setTimeout(() => setMerch(curMerch + 1), DURATION);
+    }
+
+    dots.forEach(d => d.addEventListener('click', () => setMerch(+d.dataset.idx)));
+    thumbs.forEach(t => t.addEventListener('click', () => setMerch(+t.dataset.idx)));
+    setMerch(0);
+  </script>
+</body>
+</html>
